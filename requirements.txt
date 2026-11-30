@@ -1,0 +1,8 @@
+requests
+pypdf
+python-docx
+fonttools
+# Optional (for --ocr):
+# pytesseract
+# pillow
+# pymupdf
