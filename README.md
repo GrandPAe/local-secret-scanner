@@ -1,5 +1,10 @@
 # Local Secret & Sensitive Data Scanner
 
+## Languages / Języki
+
+- [English](README.md)
+- [Polski](README_pl.md)
+
 A pair of Python tools designed for performing a comprehensive, local security audit of drives and directories to identify leaked sensitive data (passwords, API keys, private keys, and PII).
 
 The entire pipeline — from text extraction and OCR to contextual verification via a local LLM (Ollama) and viewing the interactive HTML report — runs **100% locally (offline)**. No data from scanned files ever leaves your machine.
