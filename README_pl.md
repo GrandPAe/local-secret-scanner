@@ -1,4 +1,5 @@
 # Lokalny Skaner Sekretów i Danych Wrażliwych
+[English README](README.md)
 
 Zestaw dwóch narzędzi w języku Python przeznaczonych do przeprowadzania lokalnego audytu bezpieczeństwa dysków i katalogów pod kątem wycieku danych wrażliwych (haseł, kluczy API, kluczy prywatnych, danych osobowych PII).
 
